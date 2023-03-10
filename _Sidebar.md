@@ -1,3 +1,3 @@
-# Setup Asuna in your project
+## Setup Asuna in your project
 - [[Coverage.py]]
 - [[Jest]]
