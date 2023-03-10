@@ -1,3 +1,3 @@
-- [Setup Asuna in your project using GitHub Action](Use-Asuna-with-your-project)
-  - [Coverage.py](Coverage.py)
-  - [Jest](Jest)
+# Setup Asuna in your project
+- [[Coverage.py]]
+- [[Jest]]
